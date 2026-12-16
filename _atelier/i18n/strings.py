@@ -206,7 +206,6 @@ LD = {
 
 # Engagement
 T.update({
- "Notre engagement": ("Our commitment", "Unser Engagement"),
 })
 
 # Noms propres de villes en allemand
@@ -482,7 +481,6 @@ T.update({"Les familles sans pompe funèbre vous sont orientées.": ("Families w
  'Précisions': ('Details', 'Details'),
  'Réservé aux pompes funèbres. Vous êtes une famille ?': ('For funeral homes only. Are you a family?', 'Nur für Bestattungsunternehmen. Sie sind eine Familie?'),
  'Une convention simple': ('A simple agreement', 'Eine einfache Vereinbarung'),
- "Une coordination fiable et un accompagnement professionnel pour simplifier vos rapatriements et vous laisser l'essentiel : les familles que vous accompagnez.": ('Reliable coordination and professional support to simplify your repatriations and leave you what matters most: the families you support.', 'Verlässliche Koordination und professionelle Begleitung, um Ihre Überführungen zu vereinfachen und Ihnen das Wesentliche zu lassen: die Familien, die Sie begleiten.'),
  'Vous êtes une famille ? Espace familles': ('Are you a family? Families page (in French)', 'Sie sind eine Familie? Familienbereich (auf Französisch)'),
  'Choisir votre espace': ('Choose your space', 'Ihren Bereich wählen'),
  'Espace professionnels': ('For professionals', 'Für Fachleute'),
@@ -498,12 +496,4 @@ T.update({"Les familles sans pompe funèbre vous sont orientées.": ("Families w
 
 # Confiance : angle transitaire et vécu, charte (2026-11-23)
 T.update({
- 'Pourquoi le premier vol direct ?': ('Why the first direct flight?', 'Warum der erste Direktflug?'),
- "Parce que nous l'avons vécu. Nous avons perdu des proches et attendu un vol pendant que la famille attendait. Les rites et les démarches restent chez la pompe funèbre ; notre métier de transitaire, c'est de faire gagner du temps sur le vol : le premier vol direct, sans escale, suivi jusqu'à l'atterrissage.": ("Because we have lived it. We have lost loved ones and waited for a flight while the family waited. Rites and formalities stay with the funeral home; our job as a freight forwarder is to save time on the flight: the first direct flight, no stopover, tracked until landing.", "Weil wir es selbst erlebt haben. Wir haben Angehörige verloren und auf einen Flug gewartet, während die Familie wartete. Riten und Formalitäten bleiben beim Bestattungsunternehmen; unsere Aufgabe als Luftfrachtspediteur ist es, beim Flug Zeit zu gewinnen: der erste Direktflug, ohne Zwischenstopp, begleitet bis zur Landung."),
- 'Notre engagement': ('Our commitment', 'Unser Versprechen'),
- 'Un défunt, jamais une marchandise : nous le confions nous-mêmes à la compagnie.': ('A deceased person, never cargo: we hand them over to the airline ourselves.', 'Ein Verstorbener, niemals Fracht: Wir übergeben ihn selbst an die Fluggesellschaft.'),
- "Le premier vol direct, jamais d'escale.": ('The first direct flight, never a stopover.', 'Der erste Direktflug, niemals ein Zwischenstopp.'),
- "Vous êtes informés à chaque étape, jusqu'à l'atterrissage.": ('You are kept informed at every step, until landing.', 'Sie werden bei jedem Schritt informiert, bis zur Landung.'),
- 'Un devis clair avant tout engagement, sans frais cachés.': ('A clear quote before any commitment, with no hidden fees.', 'Ein klares Angebot vor jeder Verpflichtung, ohne versteckte Kosten.'),
- 'Joignables 7 jours sur 7, jours fériés compris.': ('Reachable 7 days a week, public holidays included.', 'Erreichbar an 7 Tagen pro Woche, auch an Feiertagen.'),
 })
