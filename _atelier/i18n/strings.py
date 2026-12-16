@@ -96,7 +96,6 @@ T = {
  "Notre demande d'agrément d'agent cargo IATA est en cours d'instruction.": ("Our IATA cargo agent application is being processed.", "Unser Antrag als IATA-Frachtagent wird bearbeitet."),
  "Engagé": ("Committed", "Zugesagt"),
  "Devis avant engagement": ("Quote before commitment", "Angebot vor Verpflichtung"),
- "Logo IATA Accredited Cargo Agent": ("IATA Accredited Cargo Agent logo", "Logo IATA Accredited Cargo Agent"),
 
  # FAQ
  "Ce que les pompes funèbres nous demandent": ("What funeral homes ask us", "Was Bestattungsunternehmen uns fragen"),
